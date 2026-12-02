@@ -1,5 +1,5 @@
 # Hey Welcome to my Profile........
-I’m super excited to explore new things, learn, and grow. and i also excited to know about you.. 
+
 -----Want to know more about what I do? Scroll down to check out my journey! 👇
 
 ## 🌐 Socials:
